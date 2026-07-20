@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mapa de Asientos</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </head>
+    <body>
+
+    <h1>Mapa de Asientos</h1>
+
+    <div class="pizarra">PIZARRA</div>
+    <div class="sala">
+        {% for fila in sala %}
+            <div class="fila">
+                {% for puesto in fila %}
+                    <div class="puesto" style="background-color: {{ puesto.color }};">
+                        <span class="nombre">{{ puesto.nombre }}</span>
+                    </div>
+                {% endfor %}
+            </div>
+        {% endfor %}
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+h1 {
+    color: #333;
+}
+
+.pizarra {
+    background-color: #444;
+    color: white;
+    width: 600px;
+    margin: 0 auto 30px auto;
+    padding: 10px;
+    border-radius: 4px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.sala {
+    display: inline-block;
+}
+
+.fila {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.puesto {
+    width: 200px;
+    height: 140px;
+    margin: 5px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    box-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+}
+
+.nombre {
+    font-weight: bold;
+    text-align: center;
+    padding: 0 4px;
+}
+
+.coordenada {
+    font-size: 11px;
+    opacity: 0.85;
+    margin-top: 4px;
+}
